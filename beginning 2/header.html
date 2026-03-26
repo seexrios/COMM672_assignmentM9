@@ -6,11 +6,13 @@
     <title>Purrfect Vibes - Header</title>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="shortcut icon" href="images/favicons/favicon.ico" type="images/icon"
 </head>
 <body>
     <header>
         <div class="container">
             <a href="index.html"><img src="images/logo.png" alt="logo"></a>
+            <input type="checkbox" class="navtoggler" id="navtoggler">
             <nav>
                 <ul>
                     <li><a href="index.html">Home</a></li>
@@ -26,6 +28,10 @@
                     <li><a href="contact.html" class="button">Contact</a></li>
                 </ul>
             </nav>
+            <label for="navtoggler" class="navtogglermenu" name="navtoggler">
+                <img src="images/menu.svg" class="menuopen" alt="menu">
+                <img src="images/x.svg" class="menuclose" alt="close">
+            </label>
         </div>
     </header>
 </body>
